@@ -1,0 +1,10 @@
+# CarND-Capstone Wiki for Team FusionX
+
+This site is ongoing, but for now here are some useful links:
+
+* [ROS Documentation](http://wiki.ros.org)
+* [ROS Tutorials](http://wiki.ros.org/ROS/Tutorials)
+* [ROS Answers](https://answers.ros.org/questions/)
+* [Ubuntu install of ROS Kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu)
+* [Ubuntu 16.04.3 LTS (Xenial Xerus)](http://releases.ubuntu.com/16.04/)
+* [Docker for Mac](https://docs.docker.com/docker-for-mac/release-notes/#docker-community-edition-17091-ce-mac42-2017-12-11-stable)
