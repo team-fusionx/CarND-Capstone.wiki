@@ -8,3 +8,4 @@ This site is ongoing, but for now here are some useful links:
 * [Docker for Mac ver. 17.09.1-ce-mac42 (before file corruption issue in latest release)](https://docs.docker.com/docker-for-mac/release-notes/#docker-community-edition-17091-ce-mac42-2017-12-11-stable)
 * [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 * [Bosch Traffic Light Dataset](https://hci.iwr.uni-heidelberg.de/node/6132)
+* [Bosch Traffic Light Data Scripts](https://github.com/bosch-ros-pkg/bstld)
