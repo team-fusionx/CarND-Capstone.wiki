@@ -4,6 +4,27 @@
 * wheelbase = 112.2 inches (from Dataspeed README.pdf)
 * steering/tire angle ratio = 14.8 : 1 (from Dataspeed README.pdf)
 
+### Compute Power
+
+* 31.4 GiB Memory
+* Intel Core i7-6700K CPU @ 4 GHz x 8
+* TITAN X Graphics
+
+## Traffic Light Detection
+
+* [Bosch Traffic Light Dataset](https://hci.iwr.uni-heidelberg.de/node/6132)
+* [Bosch Traffic Light Data Scripts](https://github.com/bosch-ros-pkg/bstld)
+
+## Waypoint Updater
+
+## Waypoint Follower
+
+## Twist Controller/Drive By Wire (DBW)
+
+* [Technical FAQ from Dataspeed](http://dataspeedinc.com/wp-content/uploads/2017/07/ADAS_FAQ.pdf)
+* [DBW ADAS Kit with spec details](https://bitbucket.org/DataspeedInc/dbw_mkz_ros/downloads/ADAS_Kit_20180130.zip)
+* [DBW MKZ ROS Repo README](https://bitbucket.org/DataspeedInc/dbw_mkz_ros/raw/ecfb61cbad05e06d5de0d6a971c63c955230a982/README.pdf)
+
 ### Dataspeed DBW Interface
 
 [dbw_mkz_msgs](http://docs.ros.org/kinetic/api/dbw_mkz_msgs/html/index-msg.html)
@@ -46,27 +67,6 @@ dbw_mkz_msgs/SteeringCmd.msg
 float32 steering_wheel_angle_cmd        # rad, range -8.2 to 8.2
 float32 steering_wheel_angle_velocity   # rad/s, range 0 to 8.7, 0 = maximum
 ```
-
-### Compute Power
-
-* 31.4 GiB Memory
-* Intel Core i7-6700K CPU @ 4 GHz x 8
-* TITAN X Graphics
-
-## Traffic Light Detection
-
-* [Bosch Traffic Light Dataset](https://hci.iwr.uni-heidelberg.de/node/6132)
-* [Bosch Traffic Light Data Scripts](https://github.com/bosch-ros-pkg/bstld)
-
-## Waypoint Updater
-
-## Waypoint Follower
-
-## Twist Controller/Drive By Wire (DBW)
-
-* [Technical FAQ from Dataspeed](http://dataspeedinc.com/wp-content/uploads/2017/07/ADAS_FAQ.pdf)
-* [DBW ADAS Kit with spec details](https://bitbucket.org/DataspeedInc/dbw_mkz_ros/downloads/ADAS_Kit_20180130.zip)
-* [DBW MKZ ROS Repo README](https://bitbucket.org/DataspeedInc/dbw_mkz_ros/raw/ecfb61cbad05e06d5de0d6a971c63c955230a982/README.pdf)
 
 ## Visualization Tools
 
