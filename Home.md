@@ -12,7 +12,7 @@
 
 ## Traffic Light Detection
 
-See [Traffic Light Classifier](https://github.com/team-fusionx/CarND-Capstone/wiki/Traffic-Light-Classifier) page for more detailed info.
+See [Traffic Light Detection](https://github.com/team-fusionx/CarND-Capstone/wiki/Traffic-Light-Detection) page for more detailed info.
 
 * [Bosch Traffic Light Dataset](https://hci.iwr.uni-heidelberg.de/node/6132)
 * [Bosch Traffic Light Data Scripts](https://github.com/bosch-ros-pkg/bstld)
