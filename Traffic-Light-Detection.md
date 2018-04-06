@@ -1,4 +1,5 @@
-Model files are currently stored on the group's Google Drive.
+Model files are currently stored on the Teams Drive [FusionX Google Drive](https://drive.google.com/open?id=13CqDIlbU4wImzOfS4R_3AzWTdfOKPMoD).
+
 
 Need to investigate how to add to repo later.  
 Git LFS will **NOT** work because it doesn't support public forked repos.
