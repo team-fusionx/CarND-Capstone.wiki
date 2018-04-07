@@ -1,5 +1,3 @@
-### Visualization Tools
-
 This project includes some visualization tools for monitoring data while running the simulation using **RQT** and **RViz**.  The related layout files are stored in the **/ros/src/visualization/** folder.
 
 #### RQT (multipurpose dashboard)
