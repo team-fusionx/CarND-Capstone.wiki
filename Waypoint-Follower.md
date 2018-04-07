@@ -19,3 +19,5 @@ This algorithm receives the upcoming waypoints from [Waypoint Updater](https://g
 * Perform [look-ahead waypoint search starting from closest waypoint](https://github.com/team-fusionx/CarND-Capstone/blob/master/ros/src/waypoint_follower/src/pure_pursuit_core.cpp#L330) instead of initial waypoint in the list to prevent searching behind the car when some waypoints remain behind the car.
 
 * Tune [`minimum_lookahead_distance_`](https://github.com/team-fusionx/CarND-Capstone/blob/master/ros/src/waypoint_follower/include/pure_pursuit_core.h#L102) to be able to steer around tighter turns such as the Udacity test lot.
+
+* Fix possibility for negative target velocity twist command at high lateral velocities ([PR #76](https://github.com/team-fusionx/CarND-Capstone/pull/76)).
