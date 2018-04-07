@@ -1,5 +1,21 @@
-TODO
+In order to drive along the planned driving path consisting of waypoints with associated target speeds and yaw angles, an implementation of the [Pure Pursuit](https://www.ri.cmu.edu/pub_files/pub3/coulter_r_craig_1992_1/coulter_r_craig_1992_1.pdf) algorithm is used.
+
+This algorithm receives the upcoming waypoints from [Waypoint Updater](https://github.com/team-fusionx/CarND-Capstone/wiki/Waypoint-Updater) and publishes a target linear velocity and angular velocity for [DBW Node](https://github.com/team-fusionx/CarND-Capstone/blob/master/dbw_control.md) to control throttle/brake and steering actuators.
+
+#### Pure Pursuit Algorithm Overview
+
+* [Pure Pursuit Geometric Description](http://www.bot-thoughts.com/2014/02/avc-path-following_27.html)
+
+#### Autoware Open-source Pure Pursuit Library (Waypoint Follower)
 
 * [Autoware Open-source Libraries](https://github.com/CPFL/Autoware)
-* [Pure Pursuit Description](http://www.bot-thoughts.com/2014/02/avc-path-following_27.html)
-* [Pure Pursuit Algorithm](https://www.ri.cmu.edu/pub_files/pub3/coulter_r_craig_1992_1/coulter_r_craig_1992_1.pdf)
+
+#### Project Improvements Made to Waypoint Follower Library
+
+* Tune `verifyFollowing()` judgment distance `displacement_threshold_` and relative angle `relative_angle_threshold_` thresholds to keep more continuous steering adjustments to prevent ping-ponging around target path.
+
+* Perform closest waypoint search to pick up the correct waypoint speed targets when car has driven past the initial waypoints in the list (in case of lag or Waypoint Follower updating at a faster rate than Waypoint Updater).
+
+* Perform look-ahead waypoint search starting from closest waypoint instead of initial waypoint in the list to prevent searching behind the car when waypoints wrap around or overlap.
+
+* Tune `minimum_lookahead_distance_` to be able to steer around tighter turns such as Udacity test lot.
