@@ -1,4 +1,3 @@
-## Traffic Light Detection:
 The camera image data is used to classify the color of the upcoming traffic light and publish the index of the waypoint for nearest upcoming red lights. 
 
 ### Traffic Light Classifier
