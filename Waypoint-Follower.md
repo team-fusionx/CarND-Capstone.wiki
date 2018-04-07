@@ -12,10 +12,10 @@ This algorithm receives the upcoming waypoints from [Waypoint Updater](https://g
 
 #### Project Improvements Made to Waypoint Follower Library
 
-* Tune `verifyFollowing()` judgment distance `displacement_threshold_` and relative angle `relative_angle_threshold_` thresholds to keep more continuous steering adjustments to prevent ping-ponging around target path.
+* Tune `verifyFollowing()` judgment thresholds for distance `displacement_threshold_` and relative angle `relative_angle_threshold_` to keep more continuous steering adjustments to prevent ping-ponging around target path.
 
-* Perform closest waypoint search to pick up the correct waypoint speed targets when car has driven past the initial waypoints in the list (in case of lag or Waypoint Follower updating at a faster rate than Waypoint Updater).
+* Perform closest waypoint search to pick up the correct waypoint speed targets when the car has driven past the initial waypoints in the list (in case of lag or Waypoint Follower updating at a faster rate than Waypoint Updater).
 
-* Perform look-ahead waypoint search starting from closest waypoint instead of initial waypoint in the list to prevent searching behind the car when waypoints wrap around or overlap.
+* Perform look-ahead waypoint search starting from closest waypoint instead of initial waypoint in the list to prevent searching behind the car when some waypoints remain behind the car.
 
-* Tune `minimum_lookahead_distance_` to be able to steer around tighter turns such as Udacity test lot.
+* Tune `minimum_lookahead_distance_` to be able to steer around tighter turns such as the Udacity test lot.
