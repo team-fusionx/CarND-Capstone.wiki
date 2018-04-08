@@ -67,7 +67,7 @@ float32 steering_wheel_angle_velocity   # rad/s, range 0 to 8.7, 0 = maximum
 * [DBW ADAS Kit with spec details](https://bitbucket.org/DataspeedInc/dbw_mkz_ros/downloads/ADAS_Kit_20180130.zip)
 * [DBW MKZ ROS Repo README](https://bitbucket.org/DataspeedInc/dbw_mkz_ros/raw/ecfb61cbad05e06d5de0d6a971c63c955230a982/README.pdf)
 
-### General Reference Links
+## General Reference Links
 
 * [ROS Documentation](http://wiki.ros.org)
 * [ROS Tutorials](http://wiki.ros.org/ROS/Tutorials)
