@@ -1,21 +1,48 @@
 The camera image data is used to classify the color of the upcoming traffic light and publish the index of the waypoint for nearest upcoming red lights. 
 
 ### Traffic Light Classifier
+
+#### Architechture
+* We  took the approach of classifying the entire image. 
+* We used the transfer learning technique on the ResNet50 architecture
+* We used Keras pretrained model trained on Imagenet dataset
+* We freezed the first 150 layers and removed the top layers
+* We added one GlobalAveragePooling2D() and one Dense layer with relu activation (size = 1024) and the final softmax layer with 4 classes (Green, None, Red, Yellow). We used two dropout layers.
+* Total params: 25,689,988, Trainable params: 11,037,700, Non-trainable params: 14,652,288
+• We used Adam optimizer with a low learning rate (0.00001)
+
+#### Dataset
+* We prepared dataset by combining Simulator data provided by Udacity and real world samples of Rosbag data from test site. 
+
+#### Preprocessing
+* Training Images were resized to (224,224) which is the input to ResNet50 architechture
+* We used the preprocessing function used for training the original ResNet50 provided in the keras
+* In training we used random cropping of the image;
+    - rotation on the random angle (+/- 5 degrees)
+    - random horizontal flipping and
+    - random zooming (+/- 0.3)
+
+
+#### Trained Models
+
 Model files are currently stored on the Teams Drive [FusionX Google Drive](https://drive.google.com/open?id=13CqDIlbU4wImzOfS4R_3AzWTdfOKPMoD).
+
+##### Classifier model files should be stored in :
+/ros/src/tl_detector/light_classification/models/
 
 Need to investigate how to add to repo later.  
 Git LFS will **NOT** work because it doesn't support public forked repos.
 
-Classifier model files should be stored in:
-/ros/src/tl_detector/light_classification/models/
+##### Model versions:
 
-Model versions:
-
-* MobileNet-tl-weights-5-116-val_acc-0.94.hdf5
-    - Initial MobileNet model 3/25/2018
-
-* ResNet50-tl-weights-3-171-val_acc-1.00.hdf5
-    - Initial ResNet model 3/25/2018
+1) ResNet50-SimData-tl-weights-Best-val_acc-1.0.hdf5
+	- Trained on simulator data from highway track
+2) ResNet50-UdacityData-tl-weights-Best-val_acc-1.0.hdf5 
+	- Trained on traffic_light_bag_file.zip (old file - with sun reflections)
+3) ResNet50-UdacityPolarised-tl-weights-Best-val_acc-0.9.hdf5
+	- Trained on traffic_light_bag_file.zip (New images with glare gone)
+4) ResNet50-UdacityRealandSimMix-Best-val_acc-1.0.hdf5
+	- Trained on simulator data + Udacity data together.
 
 
 ### Closest Waypoint
