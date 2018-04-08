@@ -1,9 +1,9 @@
-## Control Area Wiki Pages
+## Project Area Wiki Pages
 
 * [Traffic Light Detection](https://github.com/team-fusionx/CarND-Capstone/wiki/Traffic-Light-Detection)
-* Waypoint Updater
-* Waypoint Follower
-* Twist Controller/Drive By Wire (DBW)
+* [Waypoint Updater](https://github.com/team-fusionx/CarND-Capstone/wiki/Waypoint-Updater)
+* [Waypoint Follower](https://github.com/team-fusionx/CarND-Capstone/wiki/Waypoint-Follower)
+* [Twist Controller/Drive By Wire (DBW)](https://github.com/team-fusionx/CarND-Capstone/wiki/Twist-Controller-DBW)
 * [Visualization Tools](https://github.com/team-fusionx/CarND-Capstone/wiki/Visualization-Tools)
 
 ## System Specifications
