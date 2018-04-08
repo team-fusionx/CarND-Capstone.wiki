@@ -22,13 +22,15 @@ The camera image data is used to classify the color of the upcoming traffic ligh
     - random horizontal flipping and
     - random zooming (+/- 0.3)
 
+#### Training
+Training was done on Flyodhub.com
+The code, graphs and results for the final model are available [[here]](https://www.floydhub.com/shrikondra/projects/traffic-light-classification/14)
 
 #### Trained Models
 
 Model files are currently stored on the Teams Drive [FusionX Google Drive](https://drive.google.com/open?id=13CqDIlbU4wImzOfS4R_3AzWTdfOKPMoD).
 
-##### Classifier model files should be stored in :
-/ros/src/tl_detector/light_classification/models/
+##### Classifier model files should be stored in : /ros/src/tl_detector/light_classification/models/
 
 Need to investigate how to add to repo later.  
 Git LFS will **NOT** work because it doesn't support public forked repos.
@@ -37,7 +39,7 @@ Git LFS will **NOT** work because it doesn't support public forked repos.
 
 1) **ResNet50-UdacityRealandSimMix-Best-val_acc-1.0.hdf5** 
 	- Trained on simulator data + Udacity data together.
-	- Works best only rosbag file as well as on highway track
+	- Works best on rosbag file as well as on highway track
 
 2) ResNet50-SimData-tl-weights-Best-val_acc-1.0.hdf5
 	- Trained on simulator data from highway track
