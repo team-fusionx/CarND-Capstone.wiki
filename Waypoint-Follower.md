@@ -2,7 +2,7 @@ In order to drive along the planned driving path consisting of waypoints with as
 
 This algorithm receives the upcoming waypoints from [Waypoint Updater](https://github.com/team-fusionx/CarND-Capstone/wiki/Waypoint-Updater) and publishes a target linear velocity and angular velocity for [DBW Node](https://github.com/team-fusionx/CarND-Capstone/blob/master/dbw_control.md) to control throttle/brake and steering actuators.
 
-#### Pure Pursuit Algorithm Overview
+### Pure Pursuit Algorithm Overview
 
 The Pure Pursuit algorithm basically finds the radius of a **circular path that is tangent to the current orientation** of the vehicle and crosses through a point on the target driving path some distance ahead (**look-ahead point**) and calculates the corresponding **target angular velocity** to follow it.  As the vehicle drives forward and steers along this arc, the look-ahead point continues to be pushed further ahead so the vehicle gradually approaches and straightens along the path.
 
@@ -12,11 +12,11 @@ The **target linear velocity** from this algorithm simply passes through the tar
 
 See this [link](http://www.bot-thoughts.com/2014/02/avc-path-following_27.html) for some helpful geometric diagrams.
 
-#### Autoware Open-source Pure Pursuit Library (Waypoint Follower)
+### Autoware Open-source Pure Pursuit Library (Waypoint Follower)
 
 For this project, the [Autoware open-source ROS library](https://github.com/CPFL/Autoware) called **Waypoint Follower** has been included by Udacity to perform the pure pursuit algorithm.  However, the base C++ algorithm had some areas that needed further improvement, described below.
 
-#### Project Improvements Made to Waypoint Follower Library
+### Project Improvements Made to Waypoint Follower Library
 
 * Tune [`verifyFollowing()`](https://github.com/team-fusionx/CarND-Capstone/blob/master/ros/src/waypoint_follower/src/pure_pursuit_core.cpp#L232) judgment thresholds for distance [`displacement_threshold_`](https://github.com/team-fusionx/CarND-Capstone/blob/master/ros/src/waypoint_follower/include/pure_pursuit_core.h#L103) and relative angle [`relative_angle_threshold_`](https://github.com/team-fusionx/CarND-Capstone/blob/master/ros/src/waypoint_follower/include/pure_pursuit_core.h#L104) to keep more continuous steering adjustments to prevent ping-ponging around target path.
 
