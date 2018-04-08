@@ -1,6 +1,6 @@
 This project includes some visualization tools for monitoring data while running the simulation using **RQT** and **RViz**.  The related layout files are stored in the **/ros/src/visualization/** folder.
 
-#### RQT (multipurpose dashboard)
+### RQT (multipurpose dashboard)
 * **Setup:**
     For plotting data in RQT, the [rqt_multiplot_plugin](https://github.com/ethz-asl/rqt_multiplot_plugin) is used instead of the base [rqt_plot](https://github.com/ros-visualization/rqt_plot) for better plotting features and performance.  To install the multiplot plugin, run:
 
@@ -27,7 +27,7 @@ This project includes some visualization tools for monitoring data while running
 
     [<img src="https://github.com/team-fusionx/CarND-Capstone/blob/master/imgs/screen_rqt_basic.png" width="800">](https://github.com/team-fusionx/CarND-Capstone/blob/master/imgs/screen_rqt_basic.png)
 
-#### RViz (3D scene view)
+### RViz (3D scene view)
 
 * **Setup:**
     To visualize the car's position relative to the waypoints and traffic lights in an RViz 3D scene, a **visualization node** is used to publish a **/visualization_marker_array** topic to populate the objects and a **/visualization_basewp_path** topic to populate a path line.
