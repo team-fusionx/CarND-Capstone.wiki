@@ -23,7 +23,7 @@ The camera image data is used to classify the color of the upcoming traffic ligh
 * We used Adam optimizer with a low learning rate (0.00001)
 
 #### Dataset
-* We prepared dataset by combining Simulator data provided by Udacity and real world samples of Rosbag data from test site. 
+* We prepared dataset by combining Simulator data provided by Udacity and real world samples of Rosbag data from test site. It is saved [[here]](https://www.floydhub.com/shrikondra/datasets/udacity-tl-mix)
 
 #### Preprocessing
 * Training Images were resized to (224,224) which is the input to ResNet50 architechture
