@@ -4,11 +4,17 @@ This algorithm receives the upcoming waypoints from [Waypoint Updater](https://g
 
 #### Pure Pursuit Algorithm Overview
 
-* [Pure Pursuit Geometric Description](http://www.bot-thoughts.com/2014/02/avc-path-following_27.html)
+The Pure Pursuit algorithm basically finds the radius of a **circular path that is tangent to the current orientation** of the vehicle and crosses through a point on the target driving path some distance ahead (**look-ahead point**) and calculates the corresponding **target angular velocity** to follow it.  As the vehicle drives forward and steers along this arc, the look-ahead point continues to be pushed further ahead so the vehicle gradually approaches and straightens along the path.
+
+The amount of look-ahead distance alters the sharpness of the steering angles, where a short look ahead causes larger steering angles but can follow sharp turns, and a large look ahead causes smaller steering angles but may cut the corners of the driving path.  The look-ahead distance is variable in proportion to the vehicle speed.
+
+The **target linear velocity** from this algorithm simply passes through the target velocity associated with the closest waypoint.
+
+See this [link](http://www.bot-thoughts.com/2014/02/avc-path-following_27.html) for some helpful geometric diagrams.
 
 #### Autoware Open-source Pure Pursuit Library (Waypoint Follower)
 
-* [Autoware Open-source Libraries](https://github.com/CPFL/Autoware)
+For this project, the [Autoware open-source ROS library](https://github.com/CPFL/Autoware) called **Waypoint Follower** has been included by Udacity to perform the pure pursuit algorithm.  However, the base C++ algorithm had some areas that needed further improvement, described below.
 
 #### Project Improvements Made to Waypoint Follower Library
 
