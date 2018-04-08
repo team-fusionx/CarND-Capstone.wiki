@@ -8,8 +8,19 @@ The camera image data is used to classify the color of the upcoming traffic ligh
 * We used Keras pretrained model trained on Imagenet dataset
 * We freezed the first 150 layers and removed the top layers
 * We added one GlobalAveragePooling2D() and one Dense layer with relu activation (size = 1024) and the final softmax layer with 4 classes (Green, None, Red, Yellow). We used two dropout layers.
+
+|Layer (type)                 |Output Shape              |Param #   
+| ------------- |:-------------:| -----:|
+|image_input (InputLayer)     |(None, 224, 224, 3)       |0         
+|resnet50 (Model)             |multiple                  |23587712  
+|global_average_pooling2d_1  |(None, 2048)              |0         
+|dropout_1 (Dropout)          |(None, 2048)              |0         
+|fc1 (Dense)                  |(None, 1024)              |2098176   
+|dropout_2 (Dropout)         |(None, 1024)     |0      
+|predictions (Dense)          |(None, 4)                 |4100      
+
 * Total params: 25,689,988, Trainable params: 11,037,700, Non-trainable params: 14,652,288
-• We used Adam optimizer with a low learning rate (0.00001)
+* We used Adam optimizer with a low learning rate (0.00001)
 
 #### Dataset
 * We prepared dataset by combining Simulator data provided by Udacity and real world samples of Rosbag data from test site. 
