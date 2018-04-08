@@ -35,14 +35,17 @@ Git LFS will **NOT** work because it doesn't support public forked repos.
 
 ##### Model versions:
 
-1) ResNet50-SimData-tl-weights-Best-val_acc-1.0.hdf5
-	- Trained on simulator data from highway track
-2) ResNet50-UdacityData-tl-weights-Best-val_acc-1.0.hdf5 
-	- Trained on traffic_light_bag_file.zip (old file - with sun reflections)
-3) ResNet50-UdacityPolarised-tl-weights-Best-val_acc-0.9.hdf5
-	- Trained on traffic_light_bag_file.zip (New images with glare gone)
-4) ResNet50-UdacityRealandSimMix-Best-val_acc-1.0.hdf5
+1) **ResNet50-UdacityRealandSimMix-Best-val_acc-1.0.hdf5** 
 	- Trained on simulator data + Udacity data together.
+	- Works best only rosbag file as well as on highway track
+
+2) ResNet50-SimData-tl-weights-Best-val_acc-1.0.hdf5
+	- Trained on simulator data from highway track
+	- Works best only on highway track
+
+2) ResNet50-UdacityMix-tl-weights-Best-val_acc-1.0.hdf5
+	- Trained on traffic_light_bag_file.zip (Trained with Images of both glare and non-glare rosbag data)
+	- Works best only on rosbag file
 
 
 ### Closest Waypoint
