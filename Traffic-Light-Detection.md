@@ -1,13 +1,15 @@
-The camera image data is used to classify the color of the upcoming traffic light and publish the index of the waypoint for nearest upcoming red lights. 
+Once the vehicle is able to process waypoints, generate steering and throttle commands, and traverse the course, it will also need stop for obstacles. Traffic lights are the first obstacle that we'll focus on. 
 
-###Traffic Light Detector
+The traffic light detection node subscribes to the following topics:
 
-The traffic light detection node takes in data from the following topics:
-* **image_color**
+* **image_color**  provides an image stream from the car's camera. These images are used to determine the color of upcoming traffic lights
 * **current_pose** provides the vehicle's current position
 * **base_waypoints** provides a complete list of waypoints of the car's course
+* **vehicle/traffic_lights** provides the (x, y, z) coordinates of all traffic lights. This helps to acquire an accurate ground truth data source for the traffic light classifier by sending the current color state of all traffic lights in the simulator. When testing on the vehicle, the color state will not be available. You'll need to rely on the position of the light and the camera image to predict it
 
-It publishes the locations to stop for red traffic lights to the **traffic_waypoint** topic.
+It publishes the index of the waypoint for the nearest upcoming red traffic light's stop line to the **traffic_waypoint** topic.
+
+The camera image data is used to classify the color of the upcoming traffic light using a classifier.
 
 ### Traffic Light Classifier
 
@@ -69,6 +71,9 @@ Git LFS will **NOT** work because it doesn't support public forked repos.
 	- Trained on traffic_light_bag_file.zip (Trained with Images of both glare and non-glare rosbag data)
 	- Works best only on rosbag file
 
+### Traffic Light Detection State Machine:
+
+The traffic light judgement is made based on the state machine which uses the previous light state information to determine the allowed light states and compare it with the classified light state before making the final judgement.
 
 ### Closest Waypoint
 The base waypoints provides the complete list of waypoints for the course. Using the car's current location and the coordinates for the traffic lights, the nearest visible traffic light ahead of the vehicle is identified. The closest waypoint index is published to the waypoint updater node.
