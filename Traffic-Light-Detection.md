@@ -9,7 +9,7 @@ The traffic light detection node subscribes to the following topics:
 
 It publishes the index of the waypoint for the nearest upcoming red traffic light's stop line to the **traffic_waypoint** topic.
 
-[<img src=".imgs/tl-detector-ros-graph.png" width="900">](https://github.com/team-fusionx/CarND-Capstone/blob/master/imgs/tl-detector-ros-graph.png)
+[<img src="./imgs/tl-detector-ros-graph.png" >](https://github.com/team-fusionx/CarND-Capstone/blob/master/imgs/tl-detector-ros-graph.png)
 
 The camera image data is used to classify the color of the upcoming traffic light using a classifier.
 
@@ -76,7 +76,7 @@ Git LFS will **NOT** work because it doesn't support public forked repos.
 ### Traffic Light Detection State Machine:
 Each predicted state has to occur `STATE_COUNT_THRESHOLD` number of times till we start using it. Otherwise the previous stable state is used. The traffic light judgement is made based on the state machine which uses the previous light state information to determine the allowed light states and compare it with the classified light state. If the classified light state doesnt match with any of the allowed light state then the previous light state is used.
 
-[<img src=".imgs/tl_state_machine.PNG" width="900">](https://github.com/team-fusionx/CarND-Capstone/blob/master/imgs/tl_state_machine.PNG)
+[<img src="./imgs/tl_state_machine.PNG" width="900">](https://github.com/team-fusionx/CarND-Capstone/blob/master/imgs/tl_state_machine.PNG)
 
 ### Closest Waypoint
 The base waypoints provides the complete list of waypoints for the course. Using the car's current location and the coordinates for the traffic lights, the nearest visible traffic light ahead of the vehicle is identified. The closest waypoint index is published to the waypoint updater node if the car is approaching nearest light i.e when the nearest traffic light is red or yellow. 
