@@ -1,5 +1,14 @@
 The camera image data is used to classify the color of the upcoming traffic light and publish the index of the waypoint for nearest upcoming red lights. 
 
+###Traffic Light Detector
+
+The traffic light detection node takes in data from the following topics:
+* **image_color**
+* **current_pose** provides the vehicle's current position
+* **base_waypoints** provides a complete list of waypoints of the car's course
+
+It publishes the locations to stop for red traffic lights to the **traffic_waypoint** topic.
+
 ### Traffic Light Classifier
 
 #### Architechture
