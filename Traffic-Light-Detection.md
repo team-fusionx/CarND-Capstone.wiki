@@ -9,7 +9,7 @@ The traffic light detection node subscribes to the following topics:
 
 It publishes the index of the waypoint for the nearest upcoming red traffic light's stop line to the **traffic_waypoint** topic.
 
-[<img src="./imgs/tl-detector-ros-graph.png" >](https://github.com/team-fusionx/CarND-Capstone/blob/master/imgs/tl-detector-ros-graph.png)
+[<img src="./imgs/tl-detector-ros-graph.png" width="900">](https://github.com/team-fusionx/CarND-Capstone/blob/master/imgs/tl-detector-ros-graph.png)
 
 The camera image data is used to classify the color of the upcoming traffic light using a classifier.
 
