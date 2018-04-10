@@ -77,6 +77,7 @@ Git LFS will **NOT** work because it doesn't support public forked repos.
 Each predicted state has to occur `STATE_COUNT_THRESHOLD` number of times till we start using it. Otherwise the previous stable state is used. The traffic light judgement is made based on the state machine which uses the previous light state information to determine the allowed light states and compare it with the classified light state. If the classified light state doesnt match with any of the allowed light state then the previous light state is used.
 
 [<img src="./imgs/tl_state_machine.PNG" width="900">]
+
 ![alt text](https://github.com/team-fusionx/CarND-Capstone/blob/master/imgs/tl_state_machine.PNG)
 
 ### Closest Waypoint
