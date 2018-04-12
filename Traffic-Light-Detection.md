@@ -52,12 +52,7 @@ The code, graphs and results for the final model are available [[here]](https://
 
 #### Trained Models
 
-Model files are currently stored on the Teams Drive [FusionX Google Drive](https://drive.google.com/open?id=13CqDIlbU4wImzOfS4R_3AzWTdfOKPMoD).
-
-##### Classifier model files should be stored in : /ros/src/tl_detector/light_classification/models/
-
-Need to investigate how to add to repo later.  
-Git LFS will **NOT** work because it doesn't support public forked repos.
+The final trained model file is included in the repository as 4 split up parts.  On first launch of the ROS program, the split parts will automatically be joined into the complete model file, stored in the `/ros/src/tl_detector/light_classification/models/` folder.
 
 ##### Model versions:
 
