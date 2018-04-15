@@ -48,7 +48,7 @@ The camera image data is used to classify the color of the upcoming traffic ligh
 
 #### Training
 Training was done on Flyodhub.com
-The code, graphs and results for the final model are available [[here]](https://www.floydhub.com/shrikondra/projects/traffic-light-classification/14)
+The code, graphs and results for the final model are available [[here]](https://www.floydhub.com/shrikondra/projects/traffic-light-classification/15)
 
 #### Trained Models
 
